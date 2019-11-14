@@ -1,6 +1,9 @@
 ## What Are Alerts?
 
 ## Valid Alerts
+
+Here is a list of currently supported alerts for the mirror:
+
 - Box
   - Box Top Left Simple
   - Box Top Left Detailed
